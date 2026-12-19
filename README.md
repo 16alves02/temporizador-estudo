@@ -1,6 +1,6 @@
 # Temporizador de Estudo
 
-Temporizador Pomodoro em **React + TypeScript + Vite**, em português europeu,
+Temporizador Pomodoro em **React + TypeScript + Vite**, em português europeu e inglês,
 com durações configuráveis, registo diário de sessões e histórico dos últimos
 7 dias - tudo guardado localmente no navegador, sem conta e sem servidor.
 
@@ -46,6 +46,7 @@ carregado e não envia dados para lado nenhum.
   atravessa em vermelho), tabela dos últimos 7 dias com a linha de hoje
   marcada a marcador, soma da semana e total acumulado com traço duplo.
   Tudo em `localStorage` com a data local de cada dia.
+- **Português e inglês** - interruptor PT/EN visível, preferência guardada em `localStorage` e suporte a `?lang=en` / `?lang=pt`; por omissão, português europeu. Fases (Focus / Short break / Long break), caderno de sessões, datas (`pt-PT` / `en-GB`), título e `lang` do documento mudam com o idioma, sem tocar na configuração nem nas estatísticas guardadas.
 - **Tempo restante no título do documento** - dá para acompanhar o bloco a
   partir de outro separador.
 - **Som opcional no fim da fase** - sinal de dois tons gerado localmente com

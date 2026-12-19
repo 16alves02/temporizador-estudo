@@ -4,3 +4,4 @@ dist
 *.tsbuildinfo
 public/screenshot-desktop.png
 public/screenshot-mobile.png
+public/screenshot-desktop-en.png

@@ -975,3 +975,37 @@ body {
     transition: none;
   }
 }
+
+/* ---------- Idioma PT/EN: placa pequena no topo, mesmo material ---------- */
+
+.topbar { flex-wrap: wrap; }
+
+.lang-toggle {
+  display: inline-flex;
+  align-self: center;
+  border: 1.5px solid var(--desk-muted);
+  border-radius: 2px;
+  background: var(--plate);
+}
+
+.lang-toggle button {
+  font-family: var(--mono);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  padding: 0.42rem 0.85rem;
+  border: 0;
+  background: transparent;
+  color: var(--desk-muted);
+  cursor: pointer;
+}
+
+.lang-toggle button + button { border-left: 1.5px solid var(--desk-muted); }
+.lang-toggle button:hover { color: var(--desk-text); }
+.lang-toggle button[aria-pressed="true"] {
+  background: var(--amber);
+  color: var(--ink);
+}
+
+/* Rótulos/unidades EN mais largos ("blocks") não podem alargar a grelha */
+.settings-fields .field { min-width: 0; }
