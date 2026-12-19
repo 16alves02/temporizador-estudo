@@ -28,14 +28,24 @@ carregado e não envia dados para lado nenhum.
   pausa longa a cada 4 focos).
 - **Durações configuráveis** - foco (1-180 min), pausa curta (1-60 min),
   pausa longa (1-90 min) e ciclos (1-12), guardadas em `localStorage`.
-- **Controlos** - iniciar, pausar, continuar, saltar fase e reiniciar.
-  Saltar uma fase de foco avança o ciclo, mas **não** conta como sessão
-  concluída.
-- **Anel de progresso SVG** com a fase atual, o estado (a correr / em pausa /
-  parado) e pontos do ciclo.
-- **Registo persistido por dia** - sessões concluídas hoje, minutos de foco
-  hoje, totais acumulados e gráfico de barras dos últimos 7 dias, em
-  `localStorage` com a data local de cada dia.
+- **Controlos táteis** - botões de pressão com sombra dura que afundam ao
+  clique (iniciar/pausar/continuar, saltar fase, reiniciar em texto
+  sublinhado), placa de ajuste com steppers -/+ por duração e interruptor
+  de balancim I/O para o som. Saltar uma fase de foco avança o ciclo, mas
+  **não** conta como sessão concluída.
+- **Cronómetro de secretária** - caixa preta com aro recartilhado,
+  parafusos e mostrador esmaltado, como um temporizador de cozinha: o
+  setor colorido é o tempo que falta, o ponteiro varre o aro e cada traço
+  é um minuto real da fase atual (mudar a duração reimprime o aro, com os
+  números a contar os minutos em falta). Carimbo da fase e estado fora do
+  centro, janela de dígitos descaída, ciclo em traços de contagem. Cor
+  decidida por fase: vermelhão no foco, azul-petróleo na pausa curta,
+  violeta na longa, sobre a superfície verde-garrafa da secretária.
+- **Caderno de sessões** - registo persistido por dia como folha pautada
+  com margem e furos: sessões de hoje em traços de contagem (o quinto
+  atravessa em vermelho), tabela dos últimos 7 dias com a linha de hoje
+  marcada a marcador, soma da semana e total acumulado com traço duplo.
+  Tudo em `localStorage` com a data local de cada dia.
 - **Tempo restante no título do documento** - dá para acompanhar o bloco a
   partir de outro separador.
 - **Som opcional no fim da fase** - sinal de dois tons gerado localmente com
@@ -43,7 +53,10 @@ carregado e não envia dados para lado nenhum.
 - **Acessível** - navegação completa por teclado com foco visível, `progressbar`
   com valores ARIA, anúncios de mudança de fase via região `aria-live`,
   etiquetas em todos os controlos e respeito por `prefers-reduced-motion`.
-- **Responsivo** - duas colunas em ecrãs largos, uma coluna em telemóvel.
+- **Responsivo e assimétrico** - cronómetro à esquerda, caderno descaído
+  e ligeiramente rodado à direita, placa de ajuste encostada à direita
+  por baixo; em telemóvel empilha cronómetro, caderno e placa, sem
+  transbordo horizontal.
 
 ## Decisões técnicas
 
@@ -74,10 +87,14 @@ carregado e não envia dados para lado nenhum.
   `exactOptionalPropertyTypes`; o build corre `tsc -b` antes do Vite.
 - **`base: './'` no Vite** - o build usa caminhos relativos e funciona em
   qualquer subpasta de alojamento estático.
-- **Identidade visual editorial clara** - fundo creme (`#FDFDF1` / `#FAFAF8`),
-  tinta quase preta (`#191919`), laranja de assinatura (`#FF6A2A` / `#FF6B00`)
-  e cinzentos quentes (`#AAA9A1`), na linha do portefólio pessoal do autor.
-  Sem bibliotecas de UI nem fontes externas.
+- **Identidade visual de objeto físico** - sem gradientes, vidro, brilho,
+  cartões iguais, pílulas ou serifadas decorativas: superfícies opacas e
+  sombras duras deslocadas. Secretária verde-garrafa (`#1A2921`), caixa
+  preta e mostrador esmaltado (`#EDEBE1`), caderno em papel pautado com
+  margem vermelha e placa metálica escura. Uma cor saturada por fase
+  (vermelhão `#BE3517`, azul-petróleo `#0F6E7E`, violeta `#5B3FA8`),
+  números tabulares em mono do sistema e microcopy pt-PT ligada aos
+  minutos reais de cada fase. Sem bibliotecas de UI nem fontes externas.
 
 ## Como correr
 
@@ -118,7 +135,7 @@ npm test
 ```
 src/
   App.tsx               Interface e ligação ao relógio/persistência
-  index.css             Identidade visual editorial clara
+  index.css             Cronómetro de secretária, caderno e placa de ajuste
   main.tsx              Ponto de entrada
   lib/
     pomodoro.ts         Máquina de estados pura do temporizador
