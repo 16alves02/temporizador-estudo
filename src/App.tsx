@@ -186,7 +186,7 @@ export default function App() {
     document.title =
       timer.status === 'parado'
         ? DEFAULT_TITLE
-        : `${formatRemaining(remainingMs)} · ${PHASE_LABELS[timer.phase]} - Temporizador de Estudo`
+        : `${formatRemaining(remainingMs)} - ${PHASE_LABELS[timer.phase]} - Temporizador de Estudo`
   }, [remainingMs, timer.phase, timer.status])
 
   useEffect(() => {
@@ -307,7 +307,7 @@ export default function App() {
           <span className="topbar-date">{todayLabel}</span>
           <span className="topbar-config">
             {config.focusMinutes}/{config.shortBreakMinutes}/{config.longBreakMinutes} min
-            {' · '}pausa longa a cada {config.cyclesUntilLongBreak}
+            {', '}pausa longa a cada {config.cyclesUntilLongBreak}
           </span>
         </p>
       </header>
@@ -508,7 +508,7 @@ export default function App() {
             <h2 id="stats-heading">Caderno de sessões</h2>
             <p className="notebook-today">
               Hoje: <strong>{today.sessions}</strong>{' '}
-              {today.sessions === 1 ? 'sessão' : 'sessões'} ·{' '}
+              {today.sessions === 1 ? 'sessão' : 'sessões'},{' '}
               {formatFocusMinutes(today.focusMinutes)} de foco
             </p>
             <p

@@ -40,7 +40,7 @@ carregado e não envia dados para lado nenhum.
   números a contar os minutos em falta). Carimbo da fase e estado fora do
   centro, janela de dígitos descaída, ciclo em traços de contagem. Cor
   decidida por fase: vermelhão no foco, azul-petróleo na pausa curta,
-  violeta na longa, sobre a superfície verde-garrafa da secretária.
+  verde musgo na longa, sobre a superfície verde-garrafa da secretária.
 - **Caderno de sessões** - registo persistido por dia como folha pautada
   com margem e furos: sessões de hoje em traços de contagem (o quinto
   atravessa em vermelho), tabela dos últimos 7 dias com a linha de hoje
@@ -90,9 +90,9 @@ carregado e não envia dados para lado nenhum.
 - **Identidade visual de objeto físico** - sem gradientes, vidro, brilho,
   cartões iguais, pílulas ou serifadas decorativas: superfícies opacas e
   sombras duras deslocadas. Secretária verde-garrafa (`#1A2921`), caixa
-  preta e mostrador esmaltado (`#EDEBE1`), caderno em papel pautado com
+  preta e mostrador esmaltado (`#ECEEE8`), caderno em papel pautado com
   margem vermelha e placa metálica escura. Uma cor saturada por fase
-  (vermelhão `#BE3517`, azul-petróleo `#0F6E7E`, violeta `#5B3FA8`),
+  (vermelhão `#BE3517`, azul-petróleo `#0F6E7E`, verde musgo `#31572C`),
   números tabulares em mono do sistema e microcopy pt-PT ligada aos
   minutos reais de cada fase. Sem bibliotecas de UI nem fontes externas.
 

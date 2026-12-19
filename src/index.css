@@ -8,7 +8,7 @@
  * do registo, com margem, furos e traços de contagem; e a placa metálica
  * de ajuste com botões de pressão. Sombras são duras e deslocadas, como
  * as de objetos pousados. A cor da fase é decidida, não pastel:
- * vermelhão no foco, azul-petróleo na pausa curta, violeta na longa.
+ * vermelhão no foco, azul-petróleo na pausa curta, verde musgo na longa.
  */
 
 :root {
@@ -16,8 +16,8 @@
   --desk-text: #e8ebdd;
   --desk-muted: #a9b7a2;
   --ink: #1c2420;
-  --face: #edebe1;
-  --paper: #f3f4ee;
+  --face: #eceee8;
+  --paper: #f2f4f0;
   --plate: #222e27;
   --plate-deep: #121915;
   --amber: #f2c230;
@@ -45,8 +45,8 @@
 }
 
 .page[data-phase='pausa-longa'] {
-  --phase: #5b3fa8;
-  --phase-strong: #4a338a;
+  --phase: #31572c;
+  --phase-strong: #27451f;
 }
 
 * {
